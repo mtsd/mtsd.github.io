@@ -1,21 +1,12 @@
 ---
 layout: default
 ---
-
-<div class="home">
-
-  <h1 class="page-heading">Articles</h1>
-
-  <ul class="post-list">
-    {% for post in site.posts %}
-      <li>
-        <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }}</span>
-
-        <h2>
-          <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
-        </h2>
-      </li>
-    {% endfor %}
+<main class="profile">
+  <h1 aria-label="Kosuke Matsuda"><span class="name" aria-hidden="true">Kosuke <b>M</b>a<b>t</b><b>s</b>u<b>d</b>a</span></h1>
+  <p>Software Engineer</p>
+  <ul>
+    <li><a rel="me" href="https://github.com/mtsd">GitHub</a></li>
+    <li><a rel="me" href="https://twitter.com/mtsd">Twitter</a></li>
+    <li><a rel="me" href="https://bsky.app/profile/mtsd.bsky.social">Bluesky</a></li>
   </ul>
-
-</div>
+</main>

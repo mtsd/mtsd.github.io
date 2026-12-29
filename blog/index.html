@@ -1,0 +1,20 @@
+---
+layout: default
+title: Writing
+description: Kosuke Matsuda の技術記事
+lang: ja
+---
+<main>
+  <h1>Writing</h1>
+  {%- assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+  {%- for year in years %}
+  <section class="year">
+    <h2>{{ year.name }}</h2>
+    <ul>
+      {%- for post in year.items %}
+      <li><a href="{{ post.url }}">{{ post.title }}</a></li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endfor %}
+</main>

@@ -1,24 +1,25 @@
-# Site settings
-title: M
-name: M
-description: mtsd is iOS and Ruby on Rails developer
-twitter_username: mtsd
-github_username: mtsd
-instagram_username: matsuda
+title: Kosuke Matsuda
+description: Kosuke Matsuda. Software Engineer.
+url: https://mtsd.github.io
+lang: en
 
-# Build settings
-markdown: kramdown
+plugins: [jekyll-gist]
 
-# Custom
-permalink: /:year/:month/:day/:title.html
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      lang: ja
+      permalink: /blog/:year/:month/:day/:title.html
+  # 英語で書いた記事
+  - scope:
+      path: _posts/2013-06-03-facebook-ios-sdk.md
+      type: posts
+    values:
+      lang: en
 
-#gems:
-#  - jekyll-feed
-#  - jekyll-gist
-
-plugins:
-  - jekyll-gist
-  - jekyll-feed
-
-# nostr
+# .well-known/nostr.json は Nostr の認証 (NIP-05) に使う
 include: [".well-known"]
+exclude: [README, Gemfile, Gemfile.lock, vendor]
