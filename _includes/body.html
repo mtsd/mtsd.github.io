@@ -1,6 +1,0 @@
-{%- comment -%}
-記事の本文は変えずに、表示のときだけ直す。
-- gist の埋め込みは JavaScript を使うため、リンクに置き換える
-- 記事どうしのリンクは、移転後の /blog/ の下に向ける
-{%- endcomment -%}
-{{ include.content | replace: '<script src="https://gist.github.com/matsuda/', '<a href="https://gist.github.com/mtsd/' | replace: '.js?file=', '?file=' | replace: '"> </script>', '">Gist</a>' | replace: 'href="/20', 'href="/blog/20' }}

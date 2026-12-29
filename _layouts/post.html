@@ -5,6 +5,6 @@ layout: default
   <article>
     <h1>{{ page.title }}</h1>
     <p class="date"><time datetime="{{ page.date | date: "%Y-%m-%d" }}">{{ page.date | date: "%Y-%m-%d" }}</time></p>
-    {% include body.html content=content %}
+    {% include rewrite-links.html content=content %}
   </article>
 </main>

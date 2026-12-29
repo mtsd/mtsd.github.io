@@ -10,7 +10,6 @@ defaults:
       path: ""
       type: posts
     values:
-      layout: post
       lang: ja
       permalink: /blog/:year/:month/:day/:title.html
   # 英語で書いた記事
