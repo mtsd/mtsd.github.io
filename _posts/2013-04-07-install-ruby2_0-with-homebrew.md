@@ -51,4 +51,4 @@ ruby2.0をrbenvでインストールしようと思ったら、ruby-buildにruby
 
 ## インストールログ
 
-[install Ruby 2.0 with Homebrew](https://gist.github.com/matsuda/5329935)
+[install Ruby 2.0 with Homebrew](https://gist.github.com/mtsd/5329935)

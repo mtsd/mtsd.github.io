@@ -8,13 +8,13 @@ Tags: OSX Homebrew
 
 	$ brew install postgresql
 
-{% gist matsuda/2963485 1_install_postgresql.log %}
+{% gist mtsd/2963485 1_install_postgresql.log %}
 
 ## 初期化
 
 	$ initdb /usr/local/var/postgres
 
-{% gist matsuda/2963485 2_create_postgresql_database.log %}
+{% gist mtsd/2963485 2_create_postgresql_database.log %}
 
 ## PostgreSQLを起動
 

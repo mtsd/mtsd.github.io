@@ -22,11 +22,11 @@ Homebrew自体をアップデートする
 
 <hr />
 
-{% gist matsuda/3186441 1_install_mysql.log %}
+{% gist mtsd/3186441 1_install_mysql.log %}
 
 ## setup MySQL
 
-{% gist matsuda/3186441 2_setup_mysql_database.log %}
+{% gist mtsd/3186441 2_setup_mysql_database.log %}
 
 
 ## 起動スクリプトの設定

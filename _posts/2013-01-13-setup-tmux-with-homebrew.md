@@ -7,7 +7,7 @@ Tags: Homebrew, tmux
 
 	$ brew install tmux
 
-{% gist matsuda/4523629 1_install_tmux.log %}
+{% gist mtsd/4523629 1_install_tmux.log %}
 
 ## Macでクリップボードを利用する
 
@@ -17,7 +17,7 @@ Tags: Homebrew, tmux
 
 	$ brew install reattach-to-user-namespace
 
-{% gist matsuda/4523629 2_install_reattach-to-user-namespace.log %}
+{% gist mtsd/4523629 2_install_reattach-to-user-namespace.log %}
 
 	$ emacs /usr/local/bin/tmuxx
 	$ chmod +x /usr/local/bin/tmuxx

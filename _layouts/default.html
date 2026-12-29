@@ -1,20 +1,31 @@
 <!DOCTYPE html>
-<html>
-
-  {% include head.html %}
-
-  <body>
-
-    {% include header.html %}
-
-    <div class="page-content">
-      <div class="wrapper">
-        {{ content }}
-      </div>
-    </div>
-
-    {% include footer.html %}
-
-  </body>
-
+{% capture title %}{% if page.title %}{{ page.title }} — {% endif %}{{ site.title }}{% endcapture -%}
+{% if page.layout == "post" -%}
+  {% assign og_type = "article" -%}
+  {% assign description = page.content | strip_html | normalize_whitespace | truncate: 120 -%}
+{% else -%}
+  {% assign og_type = "website" -%}
+  {% assign description = page.description | default: site.description -%}
+{% endif -%}
+{% assign canonical = page.url | absolute_url -%}
+<html lang="{{ page.lang | default: site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>{{ title | escape }}</title>
+  <meta name="description" content="{{ description | escape_once }}">
+  <link rel="canonical" href="{{ canonical }}">
+  <meta property="og:type" content="{{ og_type }}">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:title" content="{{ title | escape }}">
+  <meta property="og:description" content="{{ description | escape_once }}">
+  <meta property="og:url" content="{{ canonical }}">
+  <link rel="alternate" type="application/atom+xml" title="Writing — {{ site.title }}" href="/blog/feed.xml">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body{% if page.body_class %} class="{{ page.body_class }}"{% endif %}>
+{% include menu.html %}
+{{ content }}
+</body>
 </html>

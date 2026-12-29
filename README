@@ -1,2 +1,37 @@
-$ bundle install --path vendor/bundle
-$ bundle exec jekyll serve
+mtsd.github.io
+==============
+
+Kosuke Matsuda の個人サイト。HTML と CSS だけで作る。
+JavaScript は、記事に Gist を埋め込む所だけで使う。
+
+  /       プロフィール
+  /blog/  2012〜2016年の技術記事
+
+
+構成
+----
+
+  index.html              プロフィール
+  blog/                   記事の一覧とフィード (/blog/feed.xml)
+  _posts/                 記事
+  _layouts/, _includes/   共通の HTML
+  assets/                 CSS と記事の画像
+  CNAME                   独自ドメインの設定
+  .well-known/nostr.json  Nostr の認証 (NIP-05)
+
+
+手元での確認
+------------
+
+  $ bundle config set --local path vendor/bundle
+  $ bundle install
+  $ bundle exec jekyll serve
+
+http://127.0.0.1:4000/ を開く。
+
+
+公開
+----
+
+master に入ると、GitHub Pages が Jekyll でビルドして公開する。
+使えるプラグインは GitHub Pages が対応しているものだけ。

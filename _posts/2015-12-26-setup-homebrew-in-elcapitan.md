@@ -4,7 +4,7 @@ title: Setup Homebrew In El Capitan
 tags: Homebrew
 ---
 
-* [Mavericks版](/2013/11/24/setup-homebrew-in-mavericks.html)の修正
+* [Mavericks版](/blog/2013/11/24/setup-homebrew-in-mavericks.html)の修正
 
 ## install Homebrew
 
@@ -20,7 +20,7 @@ tags: Homebrew
 	(openssl)
 	$ brew install readline
 
-(readlineは[setup rbenv 2015年度](/2015/12/27/setup-rbenv-in-2015.html)でインストールしてもよい)
+(readlineは[setup rbenv 2015年度](/blog/2015/12/27/setup-rbenv-in-2015.html)でインストールしてもよい)
 
 ### setup git config
 
@@ -39,7 +39,7 @@ tags: Homebrew
 
 各dot系のファイルの設定
 
-自分の[dotfilesリポジトリ](https://github.com/matsuda/dotfiles)からクローン
+自分の[dotfilesリポジトリ](https://github.com/mtsd/dotfiles)からクローン
 
 	$ mkdir -p Dev/github && cd Dev/github # 適当なディレクトリを作って
 	$ git clone git@github.com:matsuda/dotfiles.git
