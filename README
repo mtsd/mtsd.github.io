@@ -33,5 +33,5 @@ http://127.0.0.1:4000/ を開く。
 公開
 ----
 
-master に入ると、GitHub Pages が Jekyll でビルドして公開する。
+main に入ると、GitHub Pages が Jekyll でビルドして公開する。
 使えるプラグインは GitHub Pages が対応しているものだけ。
