@@ -59,7 +59,7 @@ gitをインストールできたら、Homebrew自体をアップデートする
 
 各dot系のファイルの設定
 
-自分の[dotfilesリポジトリ](https://github.com/matsuda/dotfiles)からクローン
+自分の[dotfilesリポジトリ](https://github.com/mtsd/dotfiles)からクローン
 
 	$ mkdir -p dev/github && cd dev/github # 適当なディレクトリを作って
 	$ git clone git@github.com:matsuda/dotfiles.git
@@ -86,4 +86,4 @@ gitをインストールできたら、Homebrew自体をアップデートする
 
 ## インストールログ
 
-[log of setup Homebrew and install development tools in Marvericks](https://gist.github.com/matsuda/7623322)
+[log of setup Homebrew and install development tools in Marvericks](https://gist.github.com/mtsd/7623322)

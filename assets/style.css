@@ -179,3 +179,18 @@ pre { padding: 1rem; line-height: 1.5; overflow-x: auto; background: var(--code)
 
 article h2 { margin-top: 3.5rem; font-size: 1.25rem; }
 .date { margin: .5rem 0 3rem; color: var(--sub); }
+
+/* Gist の埋め込みを、記事のコードと同じ配色にする。
+   GitHub の CSS は後から読み込まれるので、article を付けて優先させる */
+article .gist .gist-file {
+  --bgColor-default: var(--code);
+  --fgColor-default: var(--fg);
+  --fgColor-muted: var(--sub); /* 行番号と下の説明 */
+  --borderRadius-medium: 0;
+  margin-bottom: 1.25rem;
+  border: 0;
+}
+article .gist .gist-data { border-color: var(--line); }
+article .gist .gist-meta { background: var(--code); }
+article .gist .gist-meta a { color: inherit; }
+article .gist .gist-meta a:hover { color: var(--accent); }

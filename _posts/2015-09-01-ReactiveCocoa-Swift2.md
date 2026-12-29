@@ -11,7 +11,7 @@ tags: [iOS, Swift, ReactiveCocoa, Carthage]
 
 [Carthage](https://github.com/Carthage/Carthage)でインストールする  
 
-* [以前試したCarthageの記事](/2015/08/31/Carthage.html)も参照
+* [以前試したCarthageの記事](/blog/2015/08/31/Carthage.html)も参照
 
 ~~~
 $ touch Cartfile
@@ -65,7 +65,7 @@ $ carthage update
 
 下記の記事を参考に、"ReactiveCocoa Tutorial - RAYWENDERLICH"のコードを`Swift2.0`で書きなおしてみた。
 
-[TestReactiveCocoa](https://github.com/matsuda/SwiftSamples/tree/master/TestReactiveCocoa)
+[TestReactiveCocoa](https://github.com/mtsd/SwiftSamples/tree/master/TestReactiveCocoa)
 
 
 ### 参照

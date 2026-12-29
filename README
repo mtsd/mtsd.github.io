@@ -1,7 +1,8 @@
 mtsd.github.io
 ==============
 
-Kosuke Matsuda の個人サイト。JavaScript は使わず、HTML と CSS だけで作る。
+Kosuke Matsuda の個人サイト。HTML と CSS だけで作る。
+JavaScript は、記事に Gist を埋め込む所だけで使う。
 
   /       プロフィール
   /blog/  2012〜2016年の技術記事
